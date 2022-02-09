@@ -1,0 +1,1 @@
+- Le bouton (icône de donjon) pour ouvrir la boite à outils MJ se trouve à côté du nom "gamemaster" dans la liste des joueurs en bas à gauche.
