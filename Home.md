@@ -1,1 +1,2 @@
+- [Installation du système de jeu dans Foundry VTT](https://github.com/piment/zcorps-foundryvtt/wiki/Installation-du-syst%C3%A8me-de-jeu-dan-Foundry-VTT)
 - Le bouton (icône de donjon) pour ouvrir la boite à outils MJ se trouve à côté du nom "gamemaster" dans la liste des joueurs en bas à gauche.
